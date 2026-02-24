@@ -1,0 +1,3932 @@
+{
+  "schemaVersion": "1.0",
+  "source": {
+    "docxPath": "/Users/virajbansal/Downloads/Viraj Bansal Technical Resume.docx",
+    "filename": "Viraj Bansal Technical Resume.docx"
+  },
+  "formatting": {
+    "paragraph_styles": {
+      "p_45c7406f9ee9": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:pBdr><w:bottom w:color=\"000000\" w:space=\"1\" w:sz=\"4\" w:val=\"single\" /></w:pBdr><w:spacing w:before=\"20\" w:lineRule=\"auto\" /><w:rPr><w:b w:val=\"1\" /><w:bCs w:val=\"1\" /><w:smallCaps w:val=\"1\" /><w:sz w:val=\"26\" /><w:szCs w:val=\"26\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": null,
+          "ilvl": null
+        },
+        "spacing": {
+          "before": "20",
+          "lineRule": "auto"
+        },
+        "indent": {}
+      },
+      "p_9fc6f91ec3e6": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:tabs><w:tab w:val=\"right\" w:leader=\"none\" w:pos=\"9723\" /></w:tabs><w:spacing w:before=\"120\" w:lineRule=\"auto\" /><w:rPr><w:b w:val=\"1\" /><w:bCs w:val=\"1\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": null,
+          "ilvl": null
+        },
+        "spacing": {
+          "before": "120",
+          "lineRule": "auto"
+        },
+        "indent": {}
+      },
+      "p_82416533af14": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:tabs><w:tab w:val=\"right\" w:leader=\"none\" w:pos=\"10080\" /><w:tab w:val=\"right\" w:leader=\"none\" w:pos=\"9723\" /></w:tabs><w:rPr><w:sz w:val=\"20\" /><w:szCs w:val=\"20\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": null,
+          "ilvl": null
+        },
+        "spacing": {},
+        "indent": {}
+      },
+      "p_76d15e94b45d": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:numPr><w:ilvl w:val=\"0\" /><w:numId w:val=\"3\" /></w:numPr><w:ind w:left=\"720\" w:hanging=\"360\" /><w:rPr><w:sz w:val=\"20\" /><w:szCs w:val=\"20\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": "3",
+          "ilvl": "0"
+        },
+        "spacing": {},
+        "indent": {
+          "left": "720",
+          "hanging": "360"
+        }
+      },
+      "p_30ae300b0853": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:tabs><w:tab w:val=\"right\" w:leader=\"none\" w:pos=\"10080\" /><w:tab w:val=\"right\" w:leader=\"none\" w:pos=\"9723\" /></w:tabs><w:rPr><w:b w:val=\"1\" /><w:bCs w:val=\"1\" /><w:sz w:val=\"20\" /><w:szCs w:val=\"20\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": null,
+          "ilvl": null
+        },
+        "spacing": {},
+        "indent": {}
+      },
+      "p_3d122e41f08f": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:tabs><w:tab w:val=\"right\" w:leader=\"none\" w:pos=\"9723\" /></w:tabs><w:spacing w:before=\"120\" w:lineRule=\"auto\" /><w:rPr><w:b w:val=\"1\" /><w:bCs w:val=\"1\" /><w:sz w:val=\"20\" /><w:szCs w:val=\"20\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": null,
+          "ilvl": null
+        },
+        "spacing": {
+          "before": "120",
+          "lineRule": "auto"
+        },
+        "indent": {}
+      },
+      "p_744465467259": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:pBdr><w:bottom w:color=\"000000\" w:space=\"1\" w:sz=\"4\" w:val=\"single\" /></w:pBdr><w:spacing w:before=\"60\" w:lineRule=\"auto\" /><w:rPr><w:b w:val=\"1\" /><w:bCs w:val=\"1\" /><w:smallCaps w:val=\"1\" /><w:sz w:val=\"26\" /><w:szCs w:val=\"26\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": null,
+          "ilvl": null
+        },
+        "spacing": {
+          "before": "60",
+          "lineRule": "auto"
+        },
+        "indent": {}
+      },
+      "p_ffb6ddc3105d": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:numPr><w:ilvl w:val=\"0\" /><w:numId w:val=\"1\" /></w:numPr><w:spacing w:line=\"276\" w:lineRule=\"auto\" /><w:ind w:left=\"360\" w:right=\"-202\" /><w:rPr><w:b w:val=\"1\" /><w:bCs w:val=\"1\" /><w:sz w:val=\"20\" /><w:szCs w:val=\"20\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": "1",
+          "ilvl": "0"
+        },
+        "spacing": {
+          "line": "276",
+          "lineRule": "auto"
+        },
+        "indent": {
+          "left": "360",
+          "right": "-202"
+        }
+      },
+      "p_fc6bfb6dba3e": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:pBdr><w:bottom w:color=\"000000\" w:space=\"1\" w:sz=\"4\" w:val=\"single\" /></w:pBdr><w:spacing w:before=\"60\" w:lineRule=\"auto\" /><w:rPr><w:sz w:val=\"20\" /><w:szCs w:val=\"20\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": null,
+          "ilvl": null
+        },
+        "spacing": {
+          "before": "60",
+          "lineRule": "auto"
+        },
+        "indent": {}
+      },
+      "p_0bb053b81ff8": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:tabs><w:tab w:val=\"right\" w:leader=\"none\" w:pos=\"9723\" /><w:tab w:val=\"right\" w:leader=\"none\" w:pos=\"9746\" /></w:tabs><w:spacing w:before=\"120\" w:lineRule=\"auto\" /><w:rPr><w:sz w:val=\"20\" /><w:szCs w:val=\"20\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": null,
+          "ilvl": null
+        },
+        "spacing": {
+          "before": "120",
+          "lineRule": "auto"
+        },
+        "indent": {}
+      },
+      "p_91451342f6be": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:numPr><w:ilvl w:val=\"0\" /><w:numId w:val=\"2\" /></w:numPr><w:spacing w:line=\"276\" w:lineRule=\"auto\" /><w:ind w:left=\"720\" w:hanging=\"360\" /><w:rPr><w:sz w:val=\"20\" /><w:szCs w:val=\"20\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": "2",
+          "ilvl": "0"
+        },
+        "spacing": {
+          "line": "276",
+          "lineRule": "auto"
+        },
+        "indent": {
+          "left": "720",
+          "hanging": "360"
+        }
+      },
+      "p_00d3e0f21b62": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:spacing w:line=\"276\" w:lineRule=\"auto\" /><w:rPr><w:sz w:val=\"20\" /><w:szCs w:val=\"20\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": null,
+          "ilvl": null
+        },
+        "spacing": {
+          "line": "276",
+          "lineRule": "auto"
+        },
+        "indent": {}
+      },
+      "p_4d8992b95da5": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:tabs><w:tab w:val=\"right\" w:leader=\"none\" w:pos=\"9723\" /><w:tab w:val=\"right\" w:leader=\"none\" w:pos=\"9746\" /></w:tabs><w:spacing w:before=\"120\" w:lineRule=\"auto\" /><w:rPr><w:b w:val=\"1\" /><w:bCs w:val=\"1\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": null,
+          "ilvl": null
+        },
+        "spacing": {
+          "before": "120",
+          "lineRule": "auto"
+        },
+        "indent": {}
+      },
+      "p_63e8dbe391c8": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:tabs><w:tab w:val=\"right\" w:leader=\"none\" w:pos=\"9723\" /></w:tabs><w:spacing w:line=\"276\" w:lineRule=\"auto\" /><w:rPr><w:sz w:val=\"20\" /><w:szCs w:val=\"20\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": null,
+          "ilvl": null
+        },
+        "spacing": {
+          "line": "276",
+          "lineRule": "auto"
+        },
+        "indent": {}
+      },
+      "p_fdaff1e204d4": {
+        "xml": "<w:pPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:spacing w:line=\"276\" w:lineRule=\"auto\" /><w:ind w:left=\"720\" w:firstLine=\"0\" /><w:rPr><w:sz w:val=\"22\" /><w:szCs w:val=\"22\" /></w:rPr></w:pPr>",
+        "num": {
+          "numId": null,
+          "ilvl": null
+        },
+        "spacing": {
+          "line": "276",
+          "lineRule": "auto"
+        },
+        "indent": {
+          "left": "720",
+          "firstLine": "0"
+        }
+      }
+    },
+    "run_styles": {
+      "r_3fa11f97ad0d_b": {
+        "xml": "<w:rPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:b w:val=\"1\" /><w:bCs w:val=\"1\" /><w:smallCaps w:val=\"1\" /><w:sz w:val=\"26\" /><w:szCs w:val=\"26\" /><w:rtl w:val=\"0\" /></w:rPr>",
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "font": null,
+        "size": "26",
+        "color": null
+      },
+      "r_cc9737ada097_b": {
+        "xml": "<w:rPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:b w:val=\"1\" /><w:bCs w:val=\"1\" /><w:rtl w:val=\"0\" /></w:rPr>",
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "font": null,
+        "size": null,
+        "color": null
+      },
+      "r_eb3fba2b3734": {
+        "xml": "<w:rPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:sz w:val=\"20\" /><w:szCs w:val=\"20\" /><w:rtl w:val=\"0\" /></w:rPr>",
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "font": null,
+        "size": "20",
+        "color": null
+      },
+      "r_c9216cf8e701_b": {
+        "xml": "<w:rPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:b w:val=\"1\" /><w:bCs w:val=\"1\" /><w:sz w:val=\"20\" /><w:szCs w:val=\"20\" /><w:rtl w:val=\"0\" /></w:rPr>",
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "font": null,
+        "size": "20",
+        "color": null
+      },
+      "r_8e12d6ec4255_i": {
+        "xml": "<w:rPr xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\"><w:i w:val=\"1\" /><w:iCs w:val=\"1\" /><w:sz w:val=\"20\" /><w:szCs w:val=\"20\" /><w:rtl w:val=\"0\" /></w:rPr>",
+        "bold": false,
+        "italic": true,
+        "underline": false,
+        "font": null,
+        "size": "20",
+        "color": null
+      }
+    },
+    "keyword_style_types": {
+      "b1_i0_u0": {
+        "bold": true,
+        "italic": false,
+        "underline": false
+      },
+      "b0_i1_u0": {
+        "bold": false,
+        "italic": true,
+        "underline": false
+      }
+    },
+    "numbering_xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r<w:numbering xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:sl=\"http://schemas.openxmlformats.org/schemaLibrary/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:pic=\"http://schemas.openxmlformats.org/drawingml/2006/picture\" xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:lc=\"http://schemas.openxmlformats.org/drawingml/2006/lockedCanvas\" xmlns:dgm=\"http://schemas.openxmlformats.org/drawingml/2006/diagram\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns=\"http://schemas.microsoft.com/office/tasks/2019/documenttasks\" xmlns:cr=\"http://schemas.microsoft.com/office/comments/2020/reactions\"><w:abstractNum w:abstractNumId=\"1\"><w:lvl w:ilvl=\"0\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25cf\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"360\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"1\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"o\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"1080\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Courier New\" w:cs=\"Courier New\" w:eastAsia=\"Courier New\" w:hAnsi=\"Courier New\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"2\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25aa\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"1800\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"3\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25cf\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"2520\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"4\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"o\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"3240\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Courier New\" w:cs=\"Courier New\" w:eastAsia=\"Courier New\" w:hAnsi=\"Courier New\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"5\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25aa\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"3960\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"6\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25cf\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"4680\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"7\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"o\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"5400\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Courier New\" w:cs=\"Courier New\" w:eastAsia=\"Courier New\" w:hAnsi=\"Courier New\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"8\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25aa\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"6120\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl></w:abstractNum><w:abstractNum w:abstractNumId=\"2\"><w:lvl w:ilvl=\"0\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"o\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"720\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Courier New\" w:cs=\"Courier New\" w:eastAsia=\"Courier New\" w:hAnsi=\"Courier New\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"1\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"o\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"1440\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Courier New\" w:cs=\"Courier New\" w:eastAsia=\"Courier New\" w:hAnsi=\"Courier New\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"2\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25aa\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"2160\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"3\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25cf\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"2880\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"4\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"o\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"3600\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Courier New\" w:cs=\"Courier New\" w:eastAsia=\"Courier New\" w:hAnsi=\"Courier New\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"5\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25aa\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"4320\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"6\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25cf\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"5040\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"7\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"o\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"5760\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Courier New\" w:cs=\"Courier New\" w:eastAsia=\"Courier New\" w:hAnsi=\"Courier New\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"8\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25aa\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"6480\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl></w:abstractNum><w:abstractNum w:abstractNumId=\"3\"><w:lvl w:ilvl=\"0\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"o\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"720\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Courier New\" w:cs=\"Courier New\" w:eastAsia=\"Courier New\" w:hAnsi=\"Courier New\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"1\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"o\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"1440\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Courier New\" w:cs=\"Courier New\" w:eastAsia=\"Courier New\" w:hAnsi=\"Courier New\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"2\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25aa\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"2160\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"3\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25cf\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"2880\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"4\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"o\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"3600\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Courier New\" w:cs=\"Courier New\" w:eastAsia=\"Courier New\" w:hAnsi=\"Courier New\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"5\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25aa\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"4320\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"6\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25cf\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"5040\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"7\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"o\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"5760\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Courier New\" w:cs=\"Courier New\" w:eastAsia=\"Courier New\" w:hAnsi=\"Courier New\"/></w:rPr></w:lvl><w:lvl w:ilvl=\"8\"><w:start w:val=\"1\"/><w:numFmt w:val=\"bullet\"/><w:lvlText w:val=\"\u25aa\"/><w:lvlJc w:val=\"left\"/><w:pPr><w:ind w:left=\"6480\" w:hanging=\"360\"/></w:pPr><w:rPr><w:rFonts w:ascii=\"Noto Sans Symbols\" w:cs=\"Noto Sans Symbols\" w:eastAsia=\"Noto Sans Symbols\" w:hAnsi=\"Noto Sans Symbols\"/></w:rPr></w:lvl></w:abstractNum><w:num w:numId=\"1\"><w:abstractNumId w:val=\"1\"/></w:num><w:num w:numId=\"2\"><w:abstractNumId w:val=\"2\"/></w:num><w:num w:numId=\"3\"><w:abstractNumId w:val=\"3\"/></w:num></w:numbering>"
+  },
+  "content": [
+    {
+      "id": "para_1",
+      "text": "EDUCATION",
+      "paragraph_style": "p_45c7406f9ee9",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "EDUCATION",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "EDUCATION"
+            }
+          ],
+          "run_style": "r_3fa11f97ad0d_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "section_title",
+      "formatted_spans": [
+        {
+          "text": "EDUCATION",
+          "normalized_text": "EDUCATION",
+          "run_style": "r_3fa11f97ad0d_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "id": "para_2",
+      "text": "University of Southern California (USC)\t   Los Angeles, CA",
+      "paragraph_style": "p_9fc6f91ec3e6",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "University of Southern California (USC)\t   Los Angeles, CA",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "University of Southern California (USC)"
+            },
+            {
+              "kind": "tab"
+            },
+            {
+              "kind": "text",
+              "text": "   Los Angeles, CA"
+            }
+          ],
+          "run_style": "r_cc9737ada097_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_title_row",
+      "formatted_spans": [
+        {
+          "text": "University of Southern California (USC)\t   Los Angeles, CA",
+          "normalized_text": "University of Southern California (USC) Los Angeles, CA",
+          "run_style": "r_cc9737ada097_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 58
+        }
+      ]
+    },
+    {
+      "id": "para_3",
+      "text": "Master of Science in Mathematical Data Science\tMay 2027 (Expected)",
+      "paragraph_style": "p_82416533af14",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "Master of Science in Mathematical Data Science\tMay 2027 (Expected)",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Master of Science in Mathematical Data Science"
+            },
+            {
+              "kind": "tab"
+            },
+            {
+              "kind": "text",
+              "text": "May 2027 (Expected)"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "body_line",
+      "formatted_spans": []
+    },
+    {
+      "id": "para_4",
+      "text": "GPA: 4.0",
+      "paragraph_style": "p_76d15e94b45d",
+      "num_id": "3",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "GPA: 4.0",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "GPA: 4.0"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [],
+      "keywords": []
+    },
+    {
+      "id": "para_5",
+      "text": "University of California, Berkeley\t   Berkeley, CA",
+      "paragraph_style": "p_9fc6f91ec3e6",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "University of California, Berkeley\t   Berkeley, CA",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "University of California, Berkeley"
+            },
+            {
+              "kind": "tab"
+            },
+            {
+              "kind": "text",
+              "text": "   Berkeley, CA"
+            }
+          ],
+          "run_style": "r_cc9737ada097_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_title_row",
+      "formatted_spans": [
+        {
+          "text": "University of California, Berkeley\t   Berkeley, CA",
+          "normalized_text": "University of California, Berkeley Berkeley, CA",
+          "run_style": "r_cc9737ada097_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "para_6",
+      "text": "Bachelor of Arts in Applied Mathematics\tAugust 2023",
+      "paragraph_style": "p_30ae300b0853",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "Bachelor of Arts in Applied Mathematics\tAugust 2023",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Bachelor of Arts in Applied Mathematics"
+            },
+            {
+              "kind": "tab"
+            },
+            {
+              "kind": "text",
+              "text": "August 2023"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "body_line",
+      "formatted_spans": []
+    },
+    {
+      "id": "para_7",
+      "text": "Concentration in Data Science and Economics",
+      "paragraph_style": "p_76d15e94b45d",
+      "num_id": "3",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Concentration in Data Science and Economics",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Concentration in Data Science and Economics"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [],
+      "keywords": []
+    },
+    {
+      "id": "para_8",
+      "text": "Relevant Coursework:\t   ",
+      "paragraph_style": "p_3d122e41f08f",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "Relevant Coursework:\t   ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Relevant Coursework:"
+            },
+            {
+              "kind": "tab"
+            },
+            {
+              "kind": "text",
+              "text": "   "
+            }
+          ],
+          "run_style": "r_cc9737ada097_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_title_row",
+      "formatted_spans": [
+        {
+          "text": "Relevant Coursework:\t   ",
+          "normalized_text": "Relevant Coursework:",
+          "run_style": "r_cc9737ada097_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 24
+        }
+      ]
+    },
+    {
+      "id": "para_9",
+      "text": "Numerical Analysis, Optimization, Probability Theory, Linear Algebra, PDEs, Machine Learning, Graph Theory, C++ Programming",
+      "paragraph_style": "p_76d15e94b45d",
+      "num_id": "3",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Numerical Analysis, Optimization, Probability Theory, Linear Algebra, PDEs, Machine Learning, Graph Theory, C++ Programming",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Numerical Analysis, Optimization, Probability Theory, Linear Algebra, PDEs, Machine Learning, Graph Theory, C++ Programming"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [],
+      "keywords": []
+    },
+    {
+      "id": "para_10",
+      "text": "SKILLS",
+      "paragraph_style": "p_744465467259",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "SKILLS",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "SKILLS"
+            }
+          ],
+          "run_style": "r_3fa11f97ad0d_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "section_title",
+      "formatted_spans": [
+        {
+          "text": "SKILLS",
+          "normalized_text": "SKILLS",
+          "run_style": "r_3fa11f97ad0d_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "id": "para_11",
+      "text": "Programming: Python, C/C++, CUDA, SQL",
+      "paragraph_style": "p_ffb6ddc3105d",
+      "num_id": "1",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Programming: ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Programming: "
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "Python, C/C++, CUDA, SQL",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Python, C/C++, CUDA, SQL"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "skills_bullet",
+      "formatted_spans": [
+        {
+          "text": "Programming: ",
+          "normalized_text": "Programming:",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 13
+        }
+      ]
+    },
+    {
+      "id": "para_12",
+      "text": "Libraries: NumPy, SciPy, PyTorch",
+      "paragraph_style": "p_ffb6ddc3105d",
+      "num_id": "1",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Libraries: ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Libraries: "
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "NumPy, SciPy, PyTorch",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "NumPy, SciPy, PyTorch"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "skills_bullet",
+      "formatted_spans": [
+        {
+          "text": "Libraries: ",
+          "normalized_text": "Libraries:",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "id": "para_13",
+      "text": "Software Tools: Linux, Git, Snowflake",
+      "paragraph_style": "p_ffb6ddc3105d",
+      "num_id": "1",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Software Tools:",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Software Tools:"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " Linux, Git, Snowflake",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " Linux, Git, Snowflake"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "skills_bullet",
+      "formatted_spans": [
+        {
+          "text": "Software Tools:",
+          "normalized_text": "Software Tools:",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 15
+        }
+      ]
+    },
+    {
+      "id": "para_14",
+      "text": "PROJECTS",
+      "paragraph_style": "p_fc6bfb6dba3e",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "PROJECTS",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "PROJECTS"
+            }
+          ],
+          "run_style": "r_3fa11f97ad0d_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "section_title",
+      "formatted_spans": [
+        {
+          "text": "PROJECTS",
+          "normalized_text": "PROJECTS",
+          "run_style": "r_3fa11f97ad0d_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 8
+        }
+      ]
+    },
+    {
+      "id": "para_15",
+      "text": "GPU-Accelerated Matrix Computation (CUDA, C/C++)\t\t",
+      "paragraph_style": "p_0bb053b81ff8",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "GPU-Accelerated Matrix Computation (CUDA, C/C++)\t\t",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "GPU-Accelerated Matrix Computation (CUDA, C/C++)"
+            },
+            {
+              "kind": "tab"
+            },
+            {
+              "kind": "tab"
+            }
+          ],
+          "run_style": "r_cc9737ada097_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_title_row",
+      "formatted_spans": [
+        {
+          "text": "GPU-Accelerated Matrix Computation (CUDA, C/C++)\t\t",
+          "normalized_text": "GPU-Accelerated Matrix Computation (CUDA, C/C++)",
+          "run_style": "r_cc9737ada097_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "para_16",
+      "text": "Implemented CPU and GPU versions of large-scale matrix multiplication, benchmarking performance across problem sizes",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Implemented ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Implemented "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "CPU",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "CPU"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " and ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " and "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "GPU",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "GPU"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " versions of large-scale matrix multiplication, benchmarking performance across problem sizes",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " versions of large-scale matrix multiplication, benchmarking performance across problem sizes"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "CPU",
+          "normalized_text": "CPU",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 12,
+          "end": 15
+        },
+        {
+          "text": "GPU",
+          "normalized_text": "GPU",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 20,
+          "end": 23
+        }
+      ],
+      "keywords": [
+        {
+          "text": "CPU",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 12,
+          "end": 15
+        },
+        {
+          "text": "GPU",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 20,
+          "end": 23
+        }
+      ]
+    },
+    {
+      "id": "para_17",
+      "text": "Developed na\u00efve and shared-memory tiled CUDA kernels to optimize matrix multiplication throughput and memory access patterns, analyzing compute vs memory-bound behavior relevant to on-device ML inference",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Developed na\u00efve and ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Developed na\u00efve and "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "shared-memory tiled CUDA kernels",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "shared-memory tiled CUDA kernels"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " to ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " to "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "optimize matrix multiplication",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "optimize matrix multiplication"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " throughput and memory access patterns, analyzing compute vs memory-bound behavior relevant to on-device ML inference",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " throughput and memory access patterns, analyzing compute vs memory-bound behavior relevant to on-device ML inference"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "shared-memory tiled CUDA kernels",
+          "normalized_text": "shared-memory tiled CUDA kernels",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 20,
+          "end": 52
+        },
+        {
+          "text": "optimize matrix multiplication",
+          "normalized_text": "optimize matrix multiplication",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 56,
+          "end": 86
+        }
+      ],
+      "keywords": [
+        {
+          "text": "shared-memory tiled CUDA kernels",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 20,
+          "end": 52
+        },
+        {
+          "text": "optimize matrix multiplication",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 56,
+          "end": 86
+        }
+      ]
+    },
+    {
+      "id": "para_18",
+      "text": "Compared custom kernels against cuBLAS implementations and analyzed performance scaling and GPU overhead",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Compared custom kernels against ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Compared custom kernels against "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "cuBLAS implementations",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "cuBLAS implementations"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " and analyzed performance scaling and GPU overhead",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " and analyzed performance scaling and GPU overhead"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "cuBLAS implementations",
+          "normalized_text": "cuBLAS implementations",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 32,
+          "end": 54
+        }
+      ],
+      "keywords": [
+        {
+          "text": "cuBLAS implementations",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 32,
+          "end": 54
+        }
+      ]
+    },
+    {
+      "id": "para_19",
+      "text": "Exposed CUDA kernels as shared libraries and integrated GPU acceleration into Python via ctypes",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Exposed CUDA kernels as shared libraries and integrated GPU acceleration into Python via ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Exposed CUDA kernels as shared libraries and integrated GPU acceleration into Python via "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "ctypes",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "ctypes"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "ctypes",
+          "normalized_text": "ctypes",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 89,
+          "end": 95
+        }
+      ],
+      "keywords": [
+        {
+          "text": "ctypes",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 89,
+          "end": 95
+        }
+      ]
+    },
+    {
+      "id": "para_20",
+      "text": "Cyclotron Simulation (Python)\t",
+      "paragraph_style": "p_0bb053b81ff8",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "Cyclotron Simulation (Python)\t",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Cyclotron Simulation (Python)"
+            },
+            {
+              "kind": "tab"
+            }
+          ],
+          "run_style": "r_cc9737ada097_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_title_row",
+      "formatted_spans": [
+        {
+          "text": "Cyclotron Simulation (Python)\t",
+          "normalized_text": "Cyclotron Simulation (Python)",
+          "run_style": "r_cc9737ada097_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 30
+        }
+      ]
+    },
+    {
+      "id": "para_21",
+      "text": "Built a numerical simulation of single-proton acceleration in a cyclotron, modeling Lorentz force dynamics and relativistic effects",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Built a ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Built a "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "numerical simulation",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "numerical simulation"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " of single-proton acceleration in a cyclotron, modeling Lorentz force dynamics and relativistic effects",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " of single-proton acceleration in a cyclotron, modeling Lorentz force dynamics and relativistic effects"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "numerical simulation",
+          "normalized_text": "numerical simulation",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 8,
+          "end": 28
+        }
+      ],
+      "keywords": [
+        {
+          "text": "numerical simulation",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 8,
+          "end": 28
+        }
+      ]
+    },
+    {
+      "id": "para_22",
+      "text": "Implemented time-stepped integration to study particle trajectories and energy gain under varying magnetic and RF field configurations",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Implemented time-stepped integration to study ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Implemented time-stepped integration to study "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "particle trajectories",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "particle trajectories"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " and energy gain under varying magnetic and RF field configurations",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " and energy gain under varying magnetic and RF field configurations"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "particle trajectories",
+          "normalized_text": "particle trajectories",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 46,
+          "end": 67
+        }
+      ],
+      "keywords": [
+        {
+          "text": "particle trajectories",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 46,
+          "end": 67
+        }
+      ]
+    },
+    {
+      "id": "para_23",
+      "text": "Analyzed numerical stability and scaling behavior of the simulation for different time resolutions",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Analyzed ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Analyzed "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "numerical stability",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "numerical stability"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " and scaling behavior of the simulation for different time resolutions",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " and scaling behavior of the simulation for different time resolutions"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "numerical stability",
+          "normalized_text": "numerical stability",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 9,
+          "end": 28
+        }
+      ],
+      "keywords": [
+        {
+          "text": "numerical stability",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 9,
+          "end": 28
+        }
+      ]
+    },
+    {
+      "id": "para_24",
+      "text": "Multi-Armed Bandits & Hybrid Reinforcement Learning for Stackelberg Games (Theory)\t\t",
+      "paragraph_style": "p_0bb053b81ff8",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "Multi-Armed Bandits & Hybrid Reinforcement Learning for Stackelberg Games (Theory)\t\t",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Multi-Armed Bandits & Hybrid Reinforcement Learning for Stackelberg Games (Theory)"
+            },
+            {
+              "kind": "tab"
+            },
+            {
+              "kind": "tab"
+            }
+          ],
+          "run_style": "r_cc9737ada097_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_title_row",
+      "formatted_spans": [
+        {
+          "text": "Multi-Armed Bandits & Hybrid Reinforcement Learning for Stackelberg Games (Theory)\t\t",
+          "normalized_text": "Multi-Armed Bandits & Hybrid Reinforcement Learning for Stackelberg Games (Theory)",
+          "run_style": "r_cc9737ada097_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 84
+        }
+      ]
+    },
+    {
+      "id": "para_25",
+      "text": "Exploring offline and hybrid reinforcement learning formulations for Multi-Leader\u2013Single-Follower (Stackelberg) bandit problems under strategic feedback",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Exploring ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Exploring "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "offline",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "offline"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " and ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " and "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "hybrid reinforcement learning",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "hybrid reinforcement learning"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " formulations for Multi-Leader\u2013Single-Follower (Stackelberg) bandit problems under strategic feedback",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " formulations for Multi-Leader\u2013Single-Follower (Stackelberg) bandit problems under strategic feedback"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "offline",
+          "normalized_text": "offline",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 10,
+          "end": 17
+        },
+        {
+          "text": "hybrid reinforcement learning",
+          "normalized_text": "hybrid reinforcement learning",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 22,
+          "end": 51
+        }
+      ],
+      "keywords": [
+        {
+          "text": "offline",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 10,
+          "end": 17
+        },
+        {
+          "text": "hybrid reinforcement learning",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 22,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "id": "para_26",
+      "text": "Studying how historical interaction data can reduce exploration complexity and improve tractability in hierarchical decision-making settings",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Studying how historical interaction data can ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Studying how historical interaction data can "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "reduce exploration complexity",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "reduce exploration complexity"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " and improve tractability in hierarchical decision-making settings",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " and improve tractability in hierarchical decision-making settings"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "reduce exploration complexity",
+          "normalized_text": "reduce exploration complexity",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 45,
+          "end": 74
+        }
+      ],
+      "keywords": [
+        {
+          "text": "reduce exploration complexity",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 45,
+          "end": 74
+        }
+      ]
+    },
+    {
+      "id": "para_27",
+      "text": "Numerical Study of Quadratically Regularized Optimal Transport (QOT, Python)\t",
+      "paragraph_style": "p_0bb053b81ff8",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "Numerical Study of Quadratically Regularized Optimal Transport (QOT, Python)\t",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Numerical Study of Quadratically Regularized Optimal Transport (QOT, Python)"
+            },
+            {
+              "kind": "tab"
+            }
+          ],
+          "run_style": "r_cc9737ada097_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_title_row",
+      "formatted_spans": [
+        {
+          "text": "Numerical Study of Quadratically Regularized Optimal Transport (QOT, Python)\t",
+          "normalized_text": "Numerical Study of Quadratically Regularized Optimal Transport (QOT, Python)",
+          "run_style": "r_cc9737ada097_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 77
+        }
+      ]
+    },
+    {
+      "id": "para_28",
+      "text": "Conducted numerical experiments to study the empirical convergence behavior of quadratically regularized optimal transport solvers",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Conducted numerical experiments to study the ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Conducted numerical experiments to study the "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "empirical convergence",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "empirical convergence"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " behavior of quadratically regularized ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " behavior of quadratically regularized "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "optimal transport solvers",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "optimal transport solvers"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "empirical convergence",
+          "normalized_text": "empirical convergence",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 45,
+          "end": 66
+        },
+        {
+          "text": "optimal transport solvers",
+          "normalized_text": "optimal transport solvers",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 105,
+          "end": 130
+        }
+      ],
+      "keywords": [
+        {
+          "text": "empirical convergence",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 45,
+          "end": 66
+        },
+        {
+          "text": "optimal transport solvers",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 105,
+          "end": 130
+        }
+      ]
+    },
+    {
+      "id": "para_29",
+      "text": "Implemented simulation and evaluation pipelines to compare empirical solutions against theoretical convergence guarantees",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Implemented simulation and evaluation pipelines to compare empirical solutions against theoretical convergence guarantees",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Implemented simulation and evaluation pipelines to compare empirical solutions against theoretical convergence guarantees"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [],
+      "keywords": []
+    },
+    {
+      "id": "para_30",
+      "text": "Analyzed sensitivity to regularization and sample size in numerical settings",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Analyzed sensitivity to ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Analyzed sensitivity to "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "regularization",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "regularization"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " and ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " and "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "sample size",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "sample size"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " in numerical settings",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " in numerical settings"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "regularization",
+          "normalized_text": "regularization",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 24,
+          "end": 38
+        },
+        {
+          "text": "sample size",
+          "normalized_text": "sample size",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 43,
+          "end": 54
+        }
+      ],
+      "keywords": [
+        {
+          "text": "regularization",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 24,
+          "end": 38
+        },
+        {
+          "text": "sample size",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 43,
+          "end": 54
+        }
+      ]
+    },
+    {
+      "id": "para_31",
+      "text": "LeNet-5 Convolutional Neural Network (PyTorch)\t\t",
+      "paragraph_style": "p_0bb053b81ff8",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "LeNet-5 Convolutional Neural Network (PyTorch)\t\t",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "LeNet-5 Convolutional Neural Network (PyTorch)"
+            },
+            {
+              "kind": "tab"
+            },
+            {
+              "kind": "tab"
+            }
+          ],
+          "run_style": "r_cc9737ada097_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_title_row",
+      "formatted_spans": [
+        {
+          "text": "LeNet-5 Convolutional Neural Network (PyTorch)\t\t",
+          "normalized_text": "LeNet-5 Convolutional Neural Network (PyTorch)",
+          "run_style": "r_cc9737ada097_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 48
+        }
+      ]
+    },
+    {
+      "id": "para_32",
+      "text": "Implemented a from-scratch LeNet-5 in PyTorch with custom sliding-window convolutions and an RBF output layer to classify MNIST digits ",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Implemented a ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Implemented a "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "from-scratch",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "from-scratch"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " LeNet-5 in ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " LeNet-5 in "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "PyTorch",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "PyTorch"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " with custom sliding-window convolutions and an RBF output layer to classify MNIST digits ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " with custom sliding-window convolutions and an RBF output layer to classify MNIST digits "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "from-scratch",
+          "normalized_text": "from-scratch",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 14,
+          "end": 26
+        },
+        {
+          "text": "PyTorch",
+          "normalized_text": "PyTorch",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 38,
+          "end": 45
+        }
+      ],
+      "keywords": [
+        {
+          "text": "from-scratch",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 14,
+          "end": 26
+        },
+        {
+          "text": "PyTorch",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 38,
+          "end": 45
+        }
+      ]
+    },
+    {
+      "id": "para_33",
+      "text": "Built an end-to-end training/evaluation pipeline with preprocessing, staged LR scheduling, validation/testing, and confusion-matrix analysis",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Built an end-to-end training/evaluation pipeline with preprocessing, ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Built an end-to-end training/evaluation pipeline with preprocessing, "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "staged LR scheduling",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "staged LR scheduling"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": ", validation/testing, and confusion-matrix analysis",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": ", validation/testing, and confusion-matrix analysis"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "staged LR scheduling",
+          "normalized_text": "staged LR scheduling",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 69,
+          "end": 89
+        }
+      ],
+      "keywords": [
+        {
+          "text": "staged LR scheduling",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 69,
+          "end": 89
+        }
+      ]
+    },
+    {
+      "id": "para_34",
+      "text": "",
+      "paragraph_style": "p_00d3e0f21b62",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [],
+      "semantic_type": "empty",
+      "formatted_spans": []
+    },
+    {
+      "id": "para_35",
+      "text": "",
+      "paragraph_style": "p_00d3e0f21b62",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [],
+      "semantic_type": "empty",
+      "formatted_spans": []
+    },
+    {
+      "id": "para_36",
+      "text": "EXPERIENCE",
+      "paragraph_style": "p_744465467259",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "EXPERIENCE",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "EXPERIENCE"
+            }
+          ],
+          "run_style": "r_3fa11f97ad0d_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "section_title",
+      "formatted_spans": [
+        {
+          "text": "EXPERIENCE",
+          "normalized_text": "EXPERIENCE",
+          "run_style": "r_3fa11f97ad0d_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "para_37",
+      "text": "Alpha FMC\tSan Francisco, CA",
+      "paragraph_style": "p_4d8992b95da5",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "Alpha FMC\tSan Francisco, CA",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Alpha FMC"
+            },
+            {
+              "kind": "tab"
+            },
+            {
+              "kind": "text",
+              "text": "San Francisco, CA"
+            }
+          ],
+          "run_style": "r_cc9737ada097_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_title_row",
+      "formatted_spans": [
+        {
+          "text": "Alpha FMC\tSan Francisco, CA",
+          "normalized_text": "Alpha FMC San Francisco, CA",
+          "run_style": "r_cc9737ada097_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 27
+        }
+      ]
+    },
+    {
+      "id": "para_38",
+      "text": "Solutions Analyst\tJune 2024 - August 2025",
+      "paragraph_style": "p_63e8dbe391c8",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "Solutions Analyst\t",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Solutions Analyst"
+            },
+            {
+              "kind": "tab"
+            }
+          ],
+          "run_style": "r_8e12d6ec4255_i",
+          "is_bold": false,
+          "is_italic": true,
+          "is_underline": false
+        },
+        {
+          "text": "June 2024 - August 2025",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "June 2024 - August 2025"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_subtitle_row",
+      "formatted_spans": [
+        {
+          "text": "Solutions Analyst\t",
+          "normalized_text": "Solutions Analyst",
+          "run_style": "r_8e12d6ec4255_i",
+          "style_type": "b0_i1_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 18
+        }
+      ]
+    },
+    {
+      "id": "para_39",
+      "text": "Built Python and SQL ETL pipelines in Snowflake to transform, validate, and reconcile large structured datasets, emphasizing data quality and reproducibility",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Built ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Built "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "Python and SQL ETL pipelines",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Python and SQL ETL pipelines"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " in ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " in "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "Snowflake",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Snowflake"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " to transform, validate, and reconcile large structured datasets, emphasizing data quality and reproducibility",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " to transform, validate, and reconcile large structured datasets, emphasizing data quality and reproducibility"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "Python and SQL ETL pipelines",
+          "normalized_text": "Python and SQL ETL pipelines",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 6,
+          "end": 34
+        },
+        {
+          "text": "Snowflake",
+          "normalized_text": "Snowflake",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 38,
+          "end": 47
+        }
+      ],
+      "keywords": [
+        {
+          "text": "Python and SQL ETL pipelines",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 6,
+          "end": 34
+        },
+        {
+          "text": "Snowflake",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 38,
+          "end": 47
+        }
+      ]
+    },
+    {
+      "id": "para_40",
+      "text": "Designed automated workflows using Snowflake, dbt, and Azure Data Factory to support repeatable and auditable data processing",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Designed ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Designed "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "automated workflows",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "automated workflows"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " using Snowflake, ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " using Snowflake, "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "dbt",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "dbt"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": ", and ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": ", and "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "Azure Data Factory",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Azure Data Factory"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " to support repeatable and auditable data processing",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " to support repeatable and auditable data processing"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "automated workflows",
+          "normalized_text": "automated workflows",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 9,
+          "end": 28
+        },
+        {
+          "text": "dbt",
+          "normalized_text": "dbt",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 46,
+          "end": 49
+        },
+        {
+          "text": "Azure Data Factory",
+          "normalized_text": "Azure Data Factory",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 55,
+          "end": 73
+        }
+      ],
+      "keywords": [
+        {
+          "text": "automated workflows",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 9,
+          "end": 28
+        },
+        {
+          "text": "dbt",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 46,
+          "end": 49
+        },
+        {
+          "text": "Azure Data Factory",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 55,
+          "end": 73
+        }
+      ]
+    },
+    {
+      "id": "para_41",
+      "text": "Developed analytical dashboards in Power BI and reporting pipelines to support operational quality, consistency, and outcome reliability",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Developed analytical dashboards in ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Developed analytical dashboards in "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "Power BI",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Power BI"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " and reporting pipelines to support operational quality, consistency, and outcome reliability",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " and reporting pipelines to support operational quality, consistency, and outcome reliability"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "Power BI",
+          "normalized_text": "Power BI",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 35,
+          "end": 43
+        }
+      ],
+      "keywords": [
+        {
+          "text": "Power BI",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 35,
+          "end": 43
+        }
+      ]
+    },
+    {
+      "id": "para_42",
+      "text": "Prototyped a Bayesian-network\u2013based Streamlit application with backend data interfaces for interactive \u2018what-if\u2019 analysis, enabling users to explore outcome sensitivity under uncertain inputs",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Prototyped a ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Prototyped a "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "Bayesian-network\u2013based Streamlit",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Bayesian-network\u2013based Streamlit"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " application with backend data interfaces for interactive \u2018",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " application with backend data interfaces for interactive \u2018"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "what-if",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "what-if"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "\u2019 analysis, enabling users to explore outcome sensitivity under uncertain inputs",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "\u2019 analysis, enabling users to explore outcome sensitivity under uncertain inputs"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "Bayesian-network\u2013based Streamlit",
+          "normalized_text": "Bayesian-network\u2013based Streamlit",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 13,
+          "end": 45
+        },
+        {
+          "text": "what-if",
+          "normalized_text": "what-if",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 104,
+          "end": 111
+        }
+      ],
+      "keywords": [
+        {
+          "text": "Bayesian-network\u2013based Streamlit",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 13,
+          "end": 45
+        },
+        {
+          "text": "what-if",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 104,
+          "end": 111
+        }
+      ]
+    },
+    {
+      "id": "para_43",
+      "text": "GameChanger Products\tAlameda, CA",
+      "paragraph_style": "p_4d8992b95da5",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "GameChanger Products\tAlameda, CA",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "GameChanger Products"
+            },
+            {
+              "kind": "tab"
+            },
+            {
+              "kind": "text",
+              "text": "Alameda, CA"
+            }
+          ],
+          "run_style": "r_cc9737ada097_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_title_row",
+      "formatted_spans": [
+        {
+          "text": "GameChanger Products\tAlameda, CA",
+          "normalized_text": "GameChanger Products Alameda, CA",
+          "run_style": "r_cc9737ada097_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 32
+        }
+      ]
+    },
+    {
+      "id": "para_44",
+      "text": "Data Analyst Associate\tJune - September 2023",
+      "paragraph_style": "p_63e8dbe391c8",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "Data Analyst Associate\t",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Data Analyst Associate"
+            },
+            {
+              "kind": "tab"
+            }
+          ],
+          "run_style": "r_8e12d6ec4255_i",
+          "is_bold": false,
+          "is_italic": true,
+          "is_underline": false
+        },
+        {
+          "text": "June - September 2023",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "June - September 2023"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_subtitle_row",
+      "formatted_spans": [
+        {
+          "text": "Data Analyst Associate\t",
+          "normalized_text": "Data Analyst Associate",
+          "run_style": "r_8e12d6ec4255_i",
+          "style_type": "b0_i1_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 23
+        }
+      ]
+    },
+    {
+      "id": "para_45",
+      "text": "Queried and analyzed PostgreSQL sales data to identify trends and evaluate product trial performance across stores",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Queried and analyzed ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Queried and analyzed "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "PostgreSQL sales data",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "PostgreSQL sales data"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " to identify trends and evaluate product trial performance across stores",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " to identify trends and evaluate product trial performance across stores"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "PostgreSQL sales data",
+          "normalized_text": "PostgreSQL sales data",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 21,
+          "end": 42
+        }
+      ],
+      "keywords": [
+        {
+          "text": "PostgreSQL sales data",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 21,
+          "end": 42
+        }
+      ]
+    },
+    {
+      "id": "para_46",
+      "text": "Developed Python scripts for data cleaning and preprocessing, reducing data preparation time by 30%",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Developed ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Developed "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "Python",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Python"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " scripts for data cleaning and preprocessing, ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " scripts for data cleaning and preprocessing, "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "reducing data preparation time by 30%",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "reducing data preparation time by 30%"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "Python",
+          "normalized_text": "Python",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 10,
+          "end": 16
+        },
+        {
+          "text": "reducing data preparation time by 30%",
+          "normalized_text": "reducing data preparation time by 30%",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 62,
+          "end": 99
+        }
+      ],
+      "keywords": [
+        {
+          "text": "Python",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 10,
+          "end": 16
+        },
+        {
+          "text": "reducing data preparation time by 30%",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 62,
+          "end": 99
+        }
+      ]
+    },
+    {
+      "id": "para_47",
+      "text": "Applied statistical analyses to select test and control stores for product trials, leading to a 5% improvement in trial accuracy and alignment with stakeholder objectives",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Applied statistical analyses to select test and control stores for product trials, leading to a ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Applied statistical analyses to select test and control stores for product trials, leading to a "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "5% improvement",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "5% improvement"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "in trial accuracy and alignment with stakeholder objectives",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "in trial accuracy and alignment with stakeholder objectives"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "5% improvement",
+          "normalized_text": "5% improvement",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 96,
+          "end": 110
+        },
+        {
+          "text": "in trial accuracy and alignment with stakeholder objectives",
+          "normalized_text": "in trial accuracy and alignment with stakeholder objectives",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 111,
+          "end": 170
+        }
+      ],
+      "keywords": [
+        {
+          "text": "5% improvement",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 96,
+          "end": 110
+        },
+        {
+          "text": "in trial accuracy and alignment with stakeholder objectives",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 111,
+          "end": 170
+        }
+      ]
+    },
+    {
+      "id": "para_48",
+      "text": "ODYS Aviation\tBerkeley, CA",
+      "paragraph_style": "p_4d8992b95da5",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "ODYS Aviation\tBerkeley, CA",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "ODYS Aviation"
+            },
+            {
+              "kind": "tab"
+            },
+            {
+              "kind": "text",
+              "text": "Berkeley, CA"
+            }
+          ],
+          "run_style": "r_cc9737ada097_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_title_row",
+      "formatted_spans": [
+        {
+          "text": "ODYS Aviation\tBerkeley, CA",
+          "normalized_text": "ODYS Aviation Berkeley, CA",
+          "run_style": "r_cc9737ada097_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 26
+        }
+      ]
+    },
+    {
+      "id": "para_49",
+      "text": "Lead Development Analyst, Entrepreneurs@Berkeley Club\tAugust - November 2022",
+      "paragraph_style": "p_63e8dbe391c8",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "Lead Development Analyst, Entrepreneurs@Berkeley Club\t",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Lead Development Analyst, Entrepreneurs@Berkeley Club"
+            },
+            {
+              "kind": "tab"
+            }
+          ],
+          "run_style": "r_8e12d6ec4255_i",
+          "is_bold": false,
+          "is_italic": true,
+          "is_underline": false
+        },
+        {
+          "text": "August - November 2022",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "August - November 2022"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_subtitle_row",
+      "formatted_spans": [
+        {
+          "text": "Lead Development Analyst, Entrepreneurs@Berkeley Club\t",
+          "normalized_text": "Lead Development Analyst, Entrepreneurs@Berkeley Club",
+          "run_style": "r_8e12d6ec4255_i",
+          "style_type": "b0_i1_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 54
+        }
+      ]
+    },
+    {
+      "id": "para_50",
+      "text": "Analyzed large-scale transportation and aviation datasets (StreetLight, T-100) to model operational adoption scenarios and system-level impacts",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Analyzed ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Analyzed "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "large-scale",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "large-scale"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " transportation and aviation datasets (StreetLight, T-100) to ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " transportation and aviation datasets (StreetLight, T-100) to "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "model operational adoption",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "model operational adoption"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " scenarios and system-level impacts",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " scenarios and system-level impacts"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "large-scale",
+          "normalized_text": "large-scale",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 9,
+          "end": 20
+        },
+        {
+          "text": "model operational adoption",
+          "normalized_text": "model operational adoption",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 82,
+          "end": 108
+        }
+      ],
+      "keywords": [
+        {
+          "text": "large-scale",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 9,
+          "end": 20
+        },
+        {
+          "text": "model operational adoption",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 82,
+          "end": 108
+        }
+      ]
+    },
+    {
+      "id": "para_51",
+      "text": "Built reusable Python analysis utilities (Pandas-based) to automate data cleaning, aggregation, and scenario evaluation",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Built reusable Python analysis utilities (",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Built reusable Python analysis utilities ("
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "Pandas",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Pandas"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "-based) to automate ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "-based) to automate "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "data cleaning",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "data cleaning"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": ", aggregation, and scenario evaluation",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": ", aggregation, and scenario evaluation"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "Pandas",
+          "normalized_text": "Pandas",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 42,
+          "end": 48
+        },
+        {
+          "text": "data cleaning",
+          "normalized_text": "data cleaning",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 68,
+          "end": 81
+        }
+      ],
+      "keywords": [
+        {
+          "text": "Pandas",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 42,
+          "end": 48
+        },
+        {
+          "text": "data cleaning",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 68,
+          "end": 81
+        }
+      ]
+    },
+    {
+      "id": "para_52",
+      "text": "Enabled faster iteration on data-driven decisions by standardizing analysis workflows, reducing turnaround time for stakeholder deliverables",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Enabled faster iteration on data-driven decisions by standardizing analysis workflows, reducing turnaround time for stakeholder deliverables",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Enabled faster iteration on data-driven decisions by standardizing analysis workflows, reducing turnaround time for stakeholder deliverables"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [],
+      "keywords": []
+    },
+    {
+      "id": "para_53",
+      "text": "NASA NCAS\tRemote",
+      "paragraph_style": "p_4d8992b95da5",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "NASA NCAS\tRemote",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "NASA NCAS"
+            },
+            {
+              "kind": "tab"
+            },
+            {
+              "kind": "text",
+              "text": "Remote"
+            }
+          ],
+          "run_style": "r_cc9737ada097_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_title_row",
+      "formatted_spans": [
+        {
+          "text": "NASA NCAS\tRemote",
+          "normalized_text": "NASA NCAS Remote",
+          "run_style": "r_cc9737ada097_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "para_54",
+      "text": "Computer Systems Engineering Intern\tMarch - April 2021",
+      "paragraph_style": "p_63e8dbe391c8",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "Computer Systems Engineering Intern",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Computer Systems Engineering Intern"
+            }
+          ],
+          "run_style": "r_8e12d6ec4255_i",
+          "is_bold": false,
+          "is_italic": true,
+          "is_underline": false
+        },
+        {
+          "text": "\t",
+          "tokens": [
+            {
+              "kind": "tab"
+            }
+          ],
+          "run_style": "r_8e12d6ec4255_i",
+          "is_bold": false,
+          "is_italic": true,
+          "is_underline": false
+        },
+        {
+          "text": "March - April 2021",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "March - April 2021"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_subtitle_row",
+      "formatted_spans": [
+        {
+          "text": "Computer Systems Engineering Intern",
+          "normalized_text": "Computer Systems Engineering Intern",
+          "run_style": "r_8e12d6ec4255_i",
+          "style_type": "b0_i1_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 35
+        }
+      ]
+    },
+    {
+      "id": "para_55",
+      "text": "Evaluated deep-space computing hardware for Mars mission suitability under performance, reliability, and environmental constraints, and contributed to communication scheduling analysis for rover electronics",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Evaluated deep-space computing hardware for Mars mission suitability under performance, reliability, and environmental constraints, and contributed to ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Evaluated deep-space computing hardware for Mars mission suitability under performance, reliability, and environmental constraints, and contributed to "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "communication scheduling analysis",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "communication scheduling analysis"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " for rover electronics",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " for rover electronics"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "communication scheduling analysis",
+          "normalized_text": "communication scheduling analysis",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 151,
+          "end": 184
+        }
+      ],
+      "keywords": [
+        {
+          "text": "communication scheduling analysis",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 151,
+          "end": 184
+        }
+      ]
+    },
+    {
+      "id": "para_56",
+      "text": "Analyzed resource and budget constraints for onboard computer and networking systems, supporting system-level optimization decisions",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Analyzed resource and budget constraints for onboard computer and networking systems, supporting ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Analyzed resource and budget constraints for onboard computer and networking systems, supporting "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "system-level optimization",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "system-level optimization"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " decisions",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " decisions"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "system-level optimization",
+          "normalized_text": "system-level optimization",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 97,
+          "end": 122
+        }
+      ],
+      "keywords": [
+        {
+          "text": "system-level optimization",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 97,
+          "end": 122
+        }
+      ]
+    },
+    {
+      "id": "para_57",
+      "text": "Checkbox Technologies\tNoida, India",
+      "paragraph_style": "p_4d8992b95da5",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "Checkbox Technologies\tNoida, India",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Checkbox Technologies"
+            },
+            {
+              "kind": "tab"
+            },
+            {
+              "kind": "text",
+              "text": "Noida, India"
+            }
+          ],
+          "run_style": "r_cc9737ada097_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_title_row",
+      "formatted_spans": [
+        {
+          "text": "Checkbox Technologies\tNoida, India",
+          "normalized_text": "Checkbox Technologies Noida, India",
+          "run_style": "r_cc9737ada097_b",
+          "style_type": "b1_i0_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 34
+        }
+      ]
+    },
+    {
+      "id": "para_58",
+      "text": "Embedded Systems Development Intern\tJuly - September 2020",
+      "paragraph_style": "p_63e8dbe391c8",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [
+        {
+          "text": "Embedded Systems Development Intern\t",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Embedded Systems Development Intern"
+            },
+            {
+              "kind": "tab"
+            }
+          ],
+          "run_style": "r_8e12d6ec4255_i",
+          "is_bold": false,
+          "is_italic": true,
+          "is_underline": false
+        },
+        {
+          "text": "July - September 2020",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "July - September 2020"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "item_subtitle_row",
+      "formatted_spans": [
+        {
+          "text": "Embedded Systems Development Intern\t",
+          "normalized_text": "Embedded Systems Development Intern",
+          "run_style": "r_8e12d6ec4255_i",
+          "style_type": "b0_i1_u0",
+          "role": "emphasis",
+          "start": 0,
+          "end": 36
+        }
+      ]
+    },
+    {
+      "id": "para_59",
+      "text": "Implemented Java-based REST APIs within a Linux-based embedded middleware environment, exposing channel guide data to downstream microservices",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Implemented ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Implemented "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "Java-based REST APIs",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Java-based REST APIs"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " within a ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " within a "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "Linux",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Linux"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "-based embedded middleware environment, exposing channel guide data to downstream ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "-based embedded middleware environment, exposing channel guide data to downstream "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "microservices",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "microservices"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "Java-based REST APIs",
+          "normalized_text": "Java-based REST APIs",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 12,
+          "end": 32
+        },
+        {
+          "text": "Linux",
+          "normalized_text": "Linux",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 42,
+          "end": 47
+        },
+        {
+          "text": "microservices",
+          "normalized_text": "microservices",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 129,
+          "end": 142
+        }
+      ],
+      "keywords": [
+        {
+          "text": "Java-based REST APIs",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 12,
+          "end": 32
+        },
+        {
+          "text": "Linux",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 42,
+          "end": 47
+        },
+        {
+          "text": "microservices",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 129,
+          "end": 142
+        }
+      ]
+    },
+    {
+      "id": "para_60",
+      "text": "Debugged and tested API integrations on virtualized set-top box environments, diagnosing interface and runtime issues",
+      "paragraph_style": "p_91451342f6be",
+      "num_id": "2",
+      "ilvl": "0",
+      "runs": [
+        {
+          "text": "Debugged and tested ",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Debugged and tested "
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": "API integrations",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "API integrations"
+            }
+          ],
+          "run_style": "r_c9216cf8e701_b",
+          "is_bold": true,
+          "is_italic": false,
+          "is_underline": false
+        },
+        {
+          "text": " on virtualized set-top box environments, diagnosing interface and runtime issues",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": " on virtualized set-top box environments, diagnosing interface and runtime issues"
+            }
+          ],
+          "run_style": "r_eb3fba2b3734",
+          "is_bold": false,
+          "is_italic": false,
+          "is_underline": false
+        }
+      ],
+      "semantic_type": "content_bullet",
+      "formatted_spans": [
+        {
+          "text": "API integrations",
+          "normalized_text": "API integrations",
+          "run_style": "r_c9216cf8e701_b",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 20,
+          "end": 36
+        }
+      ],
+      "keywords": [
+        {
+          "text": "API integrations",
+          "style_type": "b1_i0_u0",
+          "role": "highlight_keyword",
+          "start": 20,
+          "end": 36
+        }
+      ]
+    },
+    {
+      "id": "para_61",
+      "text": "",
+      "paragraph_style": "p_fdaff1e204d4",
+      "num_id": null,
+      "ilvl": null,
+      "runs": [],
+      "semantic_type": "empty",
+      "formatted_spans": []
+    }
+  ]
+}
