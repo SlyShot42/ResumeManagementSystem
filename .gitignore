@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated artifacts
+out/
+out_complicated/
+pipeline_demo/
+pipeline_demo_fix/
+pipeline_demo_fix2/
+pipeline_demo_fix3/
+pipeline_demo_fix4/

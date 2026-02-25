@@ -257,7 +257,11 @@ class DocxResumeTool:
                     elif kind == "tab":
                         r.append(ET.Element(w_tag("tab")))
                     elif kind == "br":
-                        r.append(ET.Element(w_tag("br")))
+                        br = ET.Element(w_tag("br"))
+                        br_type = token.get("type")
+                        if br_type:
+                            br.set(w_tag("type"), br_type)
+                        r.append(br)
                     elif kind == "cr":
                         r.append(ET.Element(w_tag("cr")))
                 p.append(r)
@@ -433,7 +437,11 @@ class DocxResumeTool:
             elif local == "tab":
                 tokens.append({"kind": "tab"})
             elif local == "br":
-                tokens.append({"kind": "br"})
+                br_type = child.attrib.get(w_tag("type"))
+                tok = {"kind": "br"}
+                if br_type:
+                    tok["type"] = br_type
+                tokens.append(tok)
             elif local == "cr":
                 tokens.append({"kind": "cr"})
         return tokens
